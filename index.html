@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faiceo's Italian Specialities</title>
+  <meta
+    name="description"
+    content="A refined Italian restaurant landing page with reservations, signature dishes, and an elegant dining experience."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navbar">
+      <a href="#home" class="brand">
+        <span class="brand-script">Faiceo's</span>
+        <span class="brand-subtitle">Italian Ristorante</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <a href="#specialities">Specialities</a>
+        <a href="#story">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+        <a href="#reservation" class="nav-cta">Reserve</a>
+      </div>
+    </nav>
+
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Authentic Cuisine Since 1989</p>
+      <h1>Faiceo's</h1>
+      <p class="hero-title">Italian Specialities</p>
+      <p class="hero-copy">
+        Rustic recipes, candlelit dining, and beautifully plated classics inspired by the timeless warmth of Italy.
+      </p>
+      <div class="hero-actions">
+        <a href="#reservation" class="button button-primary">Book a Table</a>
+        <a href="#menu" class="button button-secondary">Explore Menu</a>
+      </div>
+    </div>
+
+    <a href="#story" class="scroll-indicator" aria-label="Scroll to next section">
+      <span class="scroll-mouse"></span>
+    </a>
+  </header>
+
+  <main>
+    <section class="story-grid section-light" id="story">
+      <article class="reservation-card" id="reservation">
+        <h2>Reservations</h2>
+        <p>
+          Celebrate long lunches, intimate dinners, and special evenings in a setting filled with Italian charm.
+        </p>
+        <a href="#contact" class="button button-outline">Book a Table</a>
+      </article>
+
+      <div class="story-image story-image-large">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+          alt="Elegant outdoor restaurant seating area"
+        >
+      </div>
+
+      <div class="story-image story-image-small">
+        <img
+          src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+          alt="Beautifully set restaurant interior with wine"
+        >
+      </div>
+
+      <article class="about-card">
+        <h2>About</h2>
+        <p>
+          Faiceo's brings together handcrafted pasta, wood-fired flavors, and warm hospitality in a refined yet inviting
+          atmosphere. Every dish is prepared with seasonal ingredients and the comforting spirit of an old-world Italian table.
+        </p>
+      </article>
+    </section>
+
+    <section class="specialities-hero" id="specialities">
+      <div class="specialities-overlay"></div>
+      <div class="specialities-heading">
+        <p class="eyebrow">Chef Curated Selection</p>
+        <h2>Our Specialities</h2>
+      </div>
+    </section>
+
+    <section class="menu-section section-light" id="menu">
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-copy">
+            <h3>Lasagna</h3>
+            <p>Slow-cooked ragu, bechamel, parmesan, and herbs baked until beautifully layered.</p>
+            <span>From $16.40</span>
+          </div>
+          <img
+            src="https://images.unsplash.com/photo-1619895092538-128341789043?auto=format&fit=crop&w=900&q=80"
+            alt="Slice of lasagna served on a plate"
+          >
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-copy">
+            <h3>Eggplant Parmigiana</h3>
+            <p>Delicate eggplant layers with tomato sauce, mozzarella, basil, and olive oil.</p>
+            <span>From $15.90</span>
+          </div>
+          <img
+            src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=900&q=80"
+            alt="Italian eggplant parmigiana with rich tomato sauce"
+          >
+        </article>
+
+        <article class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=900&q=80"
+            alt="Baked pasta in a ceramic dish"
+          >
+          <div class="menu-copy">
+            <h3>Baked Rigatoni</h3>
+            <p>Oven-finished pasta with roasted garlic, creamy tomato sauce, and bubbling cheese.</p>
+            <span>From $14.80</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img
+            src="https://images.unsplash.com/photo-1625943555419-56a2cb596640?auto=format&fit=crop&w=900&q=80"
+            alt="Stacked Italian sandwich with fresh ingredients"
+          >
+          <div class="menu-copy">
+            <h3>Baricole Panini</h3>
+            <p>House focaccia filled with roasted vegetables, burrata, pesto, and peppered greens.</p>
+            <span>From $13.40</span>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card-wide">
+          <div class="menu-copy">
+            <h3>Spaghetti with Meatballs</h3>
+            <p>
+              Hand-rolled meatballs, slow-simmered San Marzano sauce, and perfectly twirled spaghetti finished with basil.
+            </p>
+            <span>From $15.40</span>
+          </div>
+          <img
+            src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80"
+            alt="Spaghetti with meatballs and tomato sauce"
+          >
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow">Reserve Your Evening</p>
+        <h2>Classic Italian Dining, Beautifully Served</h2>
+        <p>
+          Join us for handmade pasta, curated wines, and a warm atmosphere designed for memorable meals with family and friends.
+        </p>
+      </div>
+
+      <div class="contact-details">
+        <div>
+          <h3>Visit</h3>
+          <p>125 Via Roma, Little Italy, New York</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>Mon - Thu: 11:30 AM - 10 PM</p>
+          <p>Fri - Sun: 11:30 AM - 11 PM</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="tel:+12125550198">+1 (212) 555-0198</a></p>
+          <p><a href="mailto:hello@faiceos.com">hello@faiceos.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
